@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>MS Dhoni Info Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 40px;
+            background-color: #f0f0f0;
+        }
+        .container {
+            width: 80%;
+            margin: auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.2);
+        }
+        button {
+            padding: 10px 20px;
+            margin-top: 20px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+    <script>
+        function showDhoniInfo() {
+            document.getElementById("content").innerHTML = `
+                <h2>About MS Dhoni</h2>
+                <p>
+                    Mahendra Singh Dhoni is a legendary Indian cricketer and former captain of the Indian national team.
+                    Under his leadership, India won the 2007 T20 World Cup, the 2011 ICC Cricket World Cup, and the 2013 Champions Trophy.
+                    Known for his calm attitude, lightning-fast stumpings, and powerful finishing, Dhoni is considered one of the greatest captains of all time.
+                </p>
+                <p>
+                    Nicknamed "Captain Cool", Dhoni is also a successful IPL captain for Chennai Super Kings (CSK), leading them to multiple titles.
+                </p>
+            `;
+        }
+    </script>
+</head>
+<body>
+
+    <div class="container">
+        <div id="content">
+            <h1>Welcome to the Front Page</h1>
+            <p>Click "Next" to learn about a famous cricketer.</p>
+            <button onclick="showDhoniInfo()">Next</button>
+        </div>
+    </div>
+
+</body>
+</html>
